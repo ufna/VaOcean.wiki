@@ -6,6 +6,8 @@ It's necessary, because without damping actors will be too jumpy.
 
 _**Step 2:**_ Add buoyancy component and configure tension dots for mesh.
 
+![](http://ufna.ru/github/vaocean/physics_component_setup.jpg)
+
 You should use at least 4 dots (as a cross) to make actor stable. Then you should tweak:
 
 * Actor mass (check step 1 with auto-calculated value)
