@@ -1,2 +1,7 @@
 Welcome to the VaOcean wiki!
 
+Check it to know more:
+
+* [[Simple ocean setup|Simple-ocean-setup]]
+* [[Actor buoyancy setup|Actor-buoyancy-setup]]
+
