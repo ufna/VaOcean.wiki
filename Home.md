@@ -2,8 +2,19 @@ Welcome to the VaOcean wiki!
 
 **Latest release:** **[0.4-a6-fix1](https://github.com/ufna/VaOcean/releases/tag/0.4-a6-fix1)** (09 August 2014)
 
-Features
---------
+## Overview
+
+VaOcean is the **ocean surface simulation** plugin for [Unreal Engine 4](https://www.unrealengine.com/).
+
+The plugin includes:
+
+* Component that renders displacement and gradient (normal) maps in real time
+* Sample content, including water shader and grid meshes to be used on scene
+* Set of global shaders that perform FFT calculation and other tech stuff on GPU
+
+**You can use not only FFT-based ocean shader, but also included "simple" ocean shader that is just a classes material shader.** Check [[simple ocean setup|Simple-ocean-setup]] article to know more!
+
+## Features
 
 Some key things you should know about the VaOcean:
 
@@ -23,8 +34,7 @@ Ocean material shader is quite simple, and can be easily extended to fit your re
 Futher improvements are on the way! Energy-based foam, physics body reaction (like FluidSurface in UE3/UDK), splashes and bursts, rigid body swimming simulation and even more!
 
 
-Installation
-------------
+## Installation
 
 1. Download the **plugin binaries** for the [latest release](https://github.com/ufna/VaOcean/releases/tag/0.4-a6): [VaOceanBinaries.7z](https://github.com/ufna/VaOcean/releases/download/0.4-a6/VaOceanBinaries.7z).
 1. Make a "Plugins" folder under your game project directory, then copy plugin binaries to any subdirectory under "Plugins".
