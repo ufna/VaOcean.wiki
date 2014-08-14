@@ -2,7 +2,7 @@ Here's how to quickly add an ocean into your scene!
 
 ### 1. Ocean state actor
 
-_Step 1:_ Inside of the UE4 editor, in your modes section, under the place tab (shift+1), in the 'Search Classes' search box, search for VaOceanStateActorSimple, click and drag it to your scene.
+_Step 1:_ Inside of the UE4 editor, in your modes section, under the place tab (shift+1), in the 'Search Classes' search box, search for 'Va Ocean State Actor Simple', click and drag it to your scene.
 
 ![](http://ufna.ru/github/vaocean/state_actor.jpg)
 
