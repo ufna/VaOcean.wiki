@@ -1,4 +1,4 @@
-Just a small note how to add ocean into scene right way.
+Here's how to quickly add an ocean into your scene!
 
 ### 1. Ocean state actor
 
