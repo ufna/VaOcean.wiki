@@ -14,6 +14,8 @@ _Step 3:_ Now you should sync level time with internal ocean state time. Multipl
 
 ![](http://ufna.ru/github/vaocean/level_panner.jpg)
 
+Step 4: ????????? Please give more instructions on how to add the ocean to the scene
+
 ### 2. Ocean surface blueprint
 
 Plugin includes blueprints that configured to use ocean state actor as source for parameter values. Just put them on scene with **Z location to 0** for near lod and (for exmaple) Z=-100 for the far lod surface (which has **_Flat** postfix).
