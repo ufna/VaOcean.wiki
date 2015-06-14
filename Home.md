@@ -1,5 +1,7 @@
 Welcome to the VaOcean wiki!
 
+# UNFORTUNATELY PLUGIN IS DEPRECATED (CAN BE USED WITH UE4.4 ONLY)
+
 **Latest release:** **[0.4-a6-fix1](https://github.com/ufna/VaOcean/releases/tag/0.4-a6-fix1)** (09 August 2014)
 
 **Attn.!**: [[Demo project|Demo-project]] is available now!
