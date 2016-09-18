@@ -1,6 +1,6 @@
 Welcome to the VaOcean wiki!
 
-# UNFORTUNATELY PLUGIN DEVELOPMENT HAS BEEN STOPPED (SORRY, GUYS)
+# IN PROGRESS (SEPT 2016)
 
 **Latest release:** **[0.4-a6-fix1](https://github.com/ufna/VaOcean/releases/tag/0.4-a6-fix1)** (09 August 2014)
 
@@ -40,19 +40,8 @@ Futher improvements are on the way! Energy-based foam, physics body reaction (li
 
 ## Installation
 
-1. Download the **plugin binaries** for the [latest release](https://github.com/ufna/VaOcean/releases)
-1. Make a "Plugins" folder under your game project directory, then copy plugin binaries to any subdirectory under "Plugins".
+1. Download the **plugin source** from the [latest release](https://github.com/ufna/VaOcean/releases)
+1. Make a **Plugins/VaOceanPlugin** folder under your game project directory and copy plugin source into it.
 1. **Copy global shaders** from *Shaders/* plugin directory to your engine installation shaders directory (f.e. *./Unreal Engine/4.4/Engine/Shaders*).
 1. Compile your game project normally. Unreal Build Tool will detect the plugins and compile them as dependencies to your game.
-1. Launch the editor (or the game). Plugin will be initially disabled, but you can turn it on in the editor UI.
-1. Open the Plugins Editor (Window -> Plugins), search for VaOcean plugin (you can find it in the **Environment** section) and enable it by clicking the check box.
-1. Restart the Editor. The plugin will be automatically loaded at startup.
-
-
-## How To
-
-* [[Simple ocean setup|Simple-ocean-setup]]
-* [[Actor buoyancy setup|Actor-buoyancy-setup]]
-
-_You can contribute with your own articles! :)_
-
+1. Launch the editor
