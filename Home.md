@@ -14,7 +14,6 @@ The plugin includes:
 * Sample content, including water shader and grid meshes to be used on scene
 * Set of global shaders that perform FFT calculation and other tech stuff on GPU
 
-**You can use not only FFT-based ocean shader, but also ocean shader that is just a classic material shader.** Check [[simple ocean setup|Simple-ocean-setup]] article to know more!
 
 ## Features
 
