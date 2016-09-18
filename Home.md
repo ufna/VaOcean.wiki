@@ -4,8 +4,6 @@ Welcome to the VaOcean wiki!
 
 **Latest release:** **[0.4-a6-fix1](https://github.com/ufna/VaOcean/releases/tag/0.4-a6-fix1)** (09 August 2014)
 
-**Attn.!**: [[Demo project|Demo-project]] is available now!
-
 ## Overview
 
 VaOcean is the **ocean surface simulation** plugin for [Unreal Engine 4](https://www.unrealengine.com/).
